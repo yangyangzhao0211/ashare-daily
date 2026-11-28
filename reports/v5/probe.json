@@ -134,11 +134,11 @@
       ]
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-11-26",
       "quality": {
-        "date": "2026-11-19",
+        "date": "2026-11-26",
         "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded",
-        "expected_active": 5216,
+        "expected_active": 5220,
         "universe_stocks": 5223,
         "received_stocks": 5223,
         "missing_active": [],
@@ -147,7 +147,7 @@
         "all_china_a_complete": false,
         "status": "complete",
         "missing_st_flags": 0,
-        "active_rows": 5216,
+        "active_rows": 5220,
         "reason": "All expected active stocks of the historical source universe received"
       },
       "cross_checks": [
@@ -179,11 +179,11 @@
       ]
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-11-27",
       "quality": {
-        "date": "2026-11-20",
+        "date": "2026-11-27",
         "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded",
-        "expected_active": 5215,
+        "expected_active": 5218,
         "universe_stocks": 5223,
         "received_stocks": 5223,
         "missing_active": [],
@@ -192,7 +192,7 @@
         "all_china_a_complete": false,
         "status": "complete",
         "missing_st_flags": 0,
-        "active_rows": 5215,
+        "active_rows": 5218,
         "reason": "All expected active stocks of the historical source universe received"
       },
       "cross_checks": [
@@ -225,7 +225,7 @@
     }
   ],
   "all_china_a_complete": false,
-  "started_at": "2026-11-21T23:31:11.704044+00:00",
-  "completed_at": "2026-11-21T23:34:53.776933+00:00",
+  "started_at": "2026-11-28T23:51:55.867211+00:00",
+  "completed_at": "2026-11-28T23:56:57.277984+00:00",
   "note": "Verified against BaoStock historical universe and single-stock endpoint; not independent vendor validation"
 }

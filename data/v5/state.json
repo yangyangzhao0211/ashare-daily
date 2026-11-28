@@ -11537,13 +11537,13 @@
   "gate": {
     "id": "v5.0-shsz-unadjusted-strict-active-coverage",
     "passed": true,
-    "checked_at": "2026-11-21T23:34:53.776941+00:00",
+    "checked_at": "2026-11-28T23:56:57.277994+00:00",
     "sample_dates": [
       "2019-01-02",
       "2022-01-04",
       "2025-01-02",
-      "2026-11-19",
-      "2026-11-20"
+      "2026-11-26",
+      "2026-11-27"
     ],
     "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded"
   },
