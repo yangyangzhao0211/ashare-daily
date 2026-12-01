@@ -25,5 +25,11 @@
     }
   ],
   "all_china_a_complete": false,
-  "outcome": "running"
+  "outcome": "completed_with_gaps",
+  "verified_days": 1918,
+  "target_days": 1918,
+  "remaining_days": 0,
+  "latest_target_trade_date": "2026-11-30",
+  "finished_at": "2026-12-01T04:24:17.462121+00:00",
+  "elapsed_minutes": 21.85
 }
