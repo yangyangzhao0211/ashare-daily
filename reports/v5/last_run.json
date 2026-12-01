@@ -8,6 +8,10 @@
     {
       "date": "2026-11-30",
       "reason": "timeout_or_transport: request deadline exceeded"
+    },
+    {
+      "date": "2026-11-27",
+      "reason": "timeout_or_transport: request deadline exceeded"
     }
   ],
   "all_china_a_complete": false,
