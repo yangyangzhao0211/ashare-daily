@@ -11510,10 +11510,12 @@
       "rows": 5223
     },
     "2026-11-24": {
-      "attempts": 9,
+      "attempts": 10,
       "status": "complete",
       "checked_at": "2026-11-30T21:37:30.671934+00:00",
-      "rows": 5223
+      "rows": 5223,
+      "refresh_issue": "timeout_or_transport: request deadline exceeded",
+      "next_retry_at": "2026-12-01T20:24:14.738551+00:00"
     },
     "2026-11-25": {
       "attempts": 8,
@@ -11559,5 +11561,5 @@
     ],
     "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded"
   },
-  "updated_at": "2026-12-01T04:19:11.488109+00:00"
+  "updated_at": "2026-12-01T04:24:14.738602+00:00"
 }
