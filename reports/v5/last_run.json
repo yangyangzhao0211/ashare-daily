@@ -2,33 +2,20 @@
   "version": "5.0",
   "mode": "recent",
   "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded",
-  "started_at": "2026-12-02T05:59:36.688699+00:00",
+  "started_at": "2026-12-02T11:54:45.684233+00:00",
   "completed_this_run": [],
   "issues_this_run": [
     {
       "date": "2026-12-01",
       "reason": "timeout_or_transport: request deadline exceeded"
-    },
-    {
-      "date": "2026-11-30",
-      "reason": "timeout_or_transport: request deadline exceeded"
-    },
-    {
-      "date": "2026-11-27",
-      "reason": "timeout_or_transport: request deadline exceeded"
-    },
-    {
-      "date": "2026-11-26",
-      "reason": "timeout_or_transport: request deadline exceeded"
-    },
-    {
-      "date": "2026-11-25",
-      "reason": "timeout_or_transport: request deadline exceeded"
     }
   ],
   "all_china_a_complete": false,
-  "outcome": "failed",
-  "error": "Five consecutive unresolved days; circuit breaker stopped this run",
-  "finished_at": "2026-12-02T06:19:57.060440+00:00",
-  "elapsed_minutes": 20.34
+  "outcome": "completed_with_gaps",
+  "verified_days": 1918,
+  "target_days": 1919,
+  "remaining_days": 1,
+  "latest_target_trade_date": "2026-12-01",
+  "finished_at": "2026-12-02T11:58:14.231397+00:00",
+  "elapsed_minutes": 3.48
 }
