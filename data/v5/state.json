@@ -11560,6 +11560,12 @@
       "status": "retryable_error",
       "reason": "timeout_or_transport: request deadline exceeded",
       "next_retry_at": "2026-12-03T14:30:38.684596+00:00"
+    },
+    "2026-12-03": {
+      "attempts": 1,
+      "status": "retryable_error",
+      "reason": "timeout_or_transport: request deadline exceeded",
+      "next_retry_at": "2026-12-03T18:03:35.235299+00:00"
     }
   },
   "gate": {
@@ -11575,5 +11581,5 @@
     ],
     "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded"
   },
-  "updated_at": "2026-12-03T10:42:15.479557+00:00"
+  "updated_at": "2026-12-03T16:03:35.235361+00:00"
 }
