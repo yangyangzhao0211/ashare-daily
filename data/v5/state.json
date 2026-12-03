@@ -11556,10 +11556,10 @@
       "next_retry_at": "2026-12-03T18:33:15.689684+00:00"
     },
     "2026-12-02": {
-      "attempts": 2,
+      "attempts": 3,
       "status": "retryable_error",
       "reason": "timeout_or_transport: request deadline exceeded",
-      "next_retry_at": "2026-12-03T14:30:38.684596+00:00"
+      "next_retry_at": "2026-12-04T00:06:44.039030+00:00"
     },
     "2026-12-03": {
       "attempts": 1,
@@ -11581,5 +11581,5 @@
     ],
     "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded"
   },
-  "updated_at": "2026-12-03T16:03:35.235361+00:00"
+  "updated_at": "2026-12-03T16:06:44.039109+00:00"
 }
