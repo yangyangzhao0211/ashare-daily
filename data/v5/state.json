@@ -11550,10 +11550,10 @@
       "next_retry_at": "2026-12-04T02:36:24.176469+00:00"
     },
     "2026-12-01": {
-      "attempts": 3,
-      "status": "retryable_error",
-      "reason": "timeout_or_transport: request deadline exceeded",
-      "next_retry_at": "2026-12-03T18:33:15.689684+00:00"
+      "attempts": 4,
+      "status": "complete",
+      "checked_at": "2026-12-03T19:51:58.947500+00:00",
+      "rows": 5223
     },
     "2026-12-02": {
       "attempts": 3,
@@ -11562,10 +11562,10 @@
       "next_retry_at": "2026-12-04T00:06:44.039030+00:00"
     },
     "2026-12-03": {
-      "attempts": 1,
-      "status": "retryable_error",
-      "reason": "timeout_or_transport: request deadline exceeded",
-      "next_retry_at": "2026-12-03T18:03:35.235299+00:00"
+      "attempts": 2,
+      "status": "complete",
+      "checked_at": "2026-12-03T19:50:14.791068+00:00",
+      "rows": 5224
     }
   },
   "gate": {
@@ -11581,5 +11581,5 @@
     ],
     "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded"
   },
-  "updated_at": "2026-12-03T16:06:44.039109+00:00"
+  "updated_at": "2026-12-03T19:51:58.947548+00:00"
 }
