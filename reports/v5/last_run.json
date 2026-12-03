@@ -20,8 +20,15 @@
     {
       "date": "2026-11-27",
       "reason": "pagination: Full page ended without a confirmed next-page response"
+    },
+    {
+      "date": "2026-11-26",
+      "reason": "timeout_or_transport: request deadline exceeded"
     }
   ],
   "all_china_a_complete": false,
-  "outcome": "running"
+  "outcome": "failed",
+  "error": "Five consecutive unresolved days; circuit breaker stopped this run",
+  "finished_at": "2026-12-03T10:42:15.488963+00:00",
+  "elapsed_minutes": 15.05
 }
