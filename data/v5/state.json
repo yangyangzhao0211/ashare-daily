@@ -11562,10 +11562,16 @@
       "next_retry_at": "2026-12-04T00:06:44.039030+00:00"
     },
     "2026-12-03": {
-      "attempts": 2,
+      "attempts": 3,
       "status": "complete",
-      "checked_at": "2026-12-03T19:50:14.791068+00:00",
+      "checked_at": "2026-12-04T17:18:14.131686+00:00",
       "rows": 5224
+    },
+    "2026-12-04": {
+      "attempts": 1,
+      "status": "complete",
+      "checked_at": "2026-12-04T17:15:37.343286+00:00",
+      "rows": 5223
     }
   },
   "gate": {
@@ -11581,5 +11587,5 @@
     ],
     "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded"
   },
-  "updated_at": "2026-12-03T19:51:58.947548+00:00"
+  "updated_at": "2026-12-04T17:18:14.131739+00:00"
 }
