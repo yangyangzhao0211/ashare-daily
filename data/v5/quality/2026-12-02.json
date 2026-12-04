@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded",
+  "expected_active": 5217,
+  "universe_stocks": 5224,
+  "received_stocks": 5224,
+  "missing_active": [],
+  "unexpected_codes": [],
+  "source_universe_complete": true,
+  "all_china_a_complete": false,
+  "status": "complete",
+  "missing_st_flags": 0,
+  "active_rows": 5217,
+  "reason": "All expected active stocks of the historical source universe received",
+  "rows": 5224,
+  "sha256": "2081b12327b23ab914b6653e11d2ce4a7bee0b8f684749e73eebc641e2636ed9",
+  "breadth": {
+    "stocks": 5217,
+    "up_count": 3508,
+    "down_count": 1539,
+    "flat_count": 170,
+    "total_amount_yuan": 1817815326669.3599,
+    "median_pct_chg": 0.8681
+  },
+  "validated_at": "2026-12-04T17:19:55.816088+00:00"
+}
