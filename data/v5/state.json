@@ -11574,10 +11574,16 @@
   },
   "gate": {
     "id": "v5.0-shsz-unadjusted-strict-active-coverage",
-    "passed": false,
-    "started_at": "2026-12-06T00:25:17.114213+00:00",
-    "error": "timeout_or_transport: request deadline exceeded",
-    "checked_at": "2026-12-06T00:36:20.136690+00:00"
+    "passed": true,
+    "checked_at": "2026-12-07T00:36:43.884056+00:00",
+    "sample_dates": [
+      "2019-01-02",
+      "2022-01-04",
+      "2025-01-02",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded"
   },
   "updated_at": "2026-12-04T21:39:24.096491+00:00"
 }
