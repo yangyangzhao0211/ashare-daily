@@ -2,12 +2,15 @@
   "version": "5.0",
   "mode": "history",
   "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded",
-  "started_at": "2026-12-06T00:25:06.060363+00:00",
+  "started_at": "2026-12-07T00:30:15.505643+00:00",
   "completed_this_run": [],
   "issues_this_run": [],
   "all_china_a_complete": false,
-  "outcome": "failed",
-  "error": "timeout_or_transport: request deadline exceeded",
-  "finished_at": "2026-12-06T00:36:20.150323+00:00",
-  "elapsed_minutes": 11.23
+  "outcome": "batch_completed",
+  "verified_days": 1922,
+  "target_days": 1922,
+  "remaining_days": 0,
+  "latest_target_trade_date": "2026-12-04",
+  "finished_at": "2026-12-07T00:36:46.560984+00:00",
+  "elapsed_minutes": 6.52
 }
