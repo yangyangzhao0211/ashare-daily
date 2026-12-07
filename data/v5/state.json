@@ -11548,27 +11548,33 @@
       "rows": 5223
     },
     "2026-12-01": {
-      "attempts": 6,
+      "attempts": 7,
       "status": "complete",
-      "checked_at": "2026-12-04T21:38:10.109541+00:00",
+      "checked_at": "2026-12-07T22:03:48.186437+00:00",
       "rows": 5223
     },
     "2026-12-02": {
-      "attempts": 5,
+      "attempts": 6,
       "status": "complete",
-      "checked_at": "2026-12-04T21:37:04.357738+00:00",
+      "checked_at": "2026-12-07T22:03:21.911597+00:00",
       "rows": 5224
     },
     "2026-12-03": {
-      "attempts": 4,
+      "attempts": 5,
       "status": "complete",
-      "checked_at": "2026-12-04T21:35:54.815013+00:00",
+      "checked_at": "2026-12-07T22:02:52.932559+00:00",
       "rows": 5224
     },
     "2026-12-04": {
-      "attempts": 2,
+      "attempts": 3,
       "status": "complete",
-      "checked_at": "2026-12-04T21:34:48.326936+00:00",
+      "checked_at": "2026-12-07T22:02:25.588484+00:00",
+      "rows": 5223
+    },
+    "2026-12-07": {
+      "attempts": 1,
+      "status": "complete",
+      "checked_at": "2026-12-07T22:01:55.606959+00:00",
       "rows": 5223
     }
   },
@@ -11585,5 +11591,5 @@
     ],
     "scope": "BaoStock historical Shanghai/Shenzhen A-share universe; Beijing excluded"
   },
-  "updated_at": "2026-12-04T21:39:24.096491+00:00"
+  "updated_at": "2026-12-07T22:03:48.186491+00:00"
 }

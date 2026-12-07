@@ -13,7 +13,7 @@
   "active_rows": 5219,
   "reason": "All expected active stocks of the historical source universe received",
   "rows": 5223,
-  "sha256": "50d761a77f758b910844f8da389d8117bfd09769dd5ed190ac0fde8ed44b678b",
+  "sha256": "8be0eaf91019a2118925160349d021e1b1ace41bd5a2c58bc99d86de4f1ef048",
   "breadth": {
     "stocks": 5219,
     "up_count": 449,
@@ -22,5 +22,5 @@
     "total_amount_yuan": 2022672449181.1401,
     "median_pct_chg": -4.2345
   },
-  "validated_at": "2026-12-04T21:34:48.326496+00:00"
+  "validated_at": "2026-12-07T22:02:25.588093+00:00"
 }
