@@ -20,8 +20,15 @@
     {
       "date": "2026-12-02",
       "reason": "timeout_or_transport: request deadline exceeded"
+    },
+    {
+      "date": "2026-12-01",
+      "reason": "timeout_or_transport: request deadline exceeded"
     }
   ],
   "all_china_a_complete": false,
-  "outcome": "running"
+  "outcome": "failed",
+  "error": "Five consecutive unresolved days; circuit breaker stopped this run",
+  "finished_at": "2026-12-08T03:23:49.437340+00:00",
+  "elapsed_minutes": 18.06
 }
